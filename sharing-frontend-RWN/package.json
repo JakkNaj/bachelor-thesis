@@ -15,5 +15,11 @@
 		"prettier": "^3.5.3",
 		"prettier-plugin-organize-imports": "^4.1.0",
 		"typescript": "^5.3.3"
+	},
+	"overrides": {
+		"@asyncapi/specs": "6.8.1"
+	},
+	"resolutions": {
+		"@asyncapi/specs": "6.8.1"
 	}
 }

@@ -59,5 +59,8 @@
     "react-test-renderer": "^18.2.0",
     "typescript": "^5.3.3"
   },
+  "overrides": {
+    "@asyncapi/specs": "6.8.1"
+  },
   "private": true
 }
