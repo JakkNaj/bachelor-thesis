@@ -54,5 +54,8 @@
     "webpack-bundle-analyzer": "^4.10.2",
     "expo-atlas": "^0.4.0"
   },
+  "overrides": {
+    "@asyncapi/specs": "6.8.1"
+  },
   "private": true
 }
